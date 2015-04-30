@@ -13,7 +13,7 @@
 * Kenneth: Weekday/weekend airfares differentiated
 * John: one person trying to avoid/meet up with another person
 * Shian: Diminishing returns of staying in one city
-* Group: multiple people trying to spend as much time as group when they all travel to Europe
+* Group: multiple people trying to spend as much time as a group when they all travel to Europe
  + varying utility cost depending on who you’re with
 * After group extension: living with relatives reduces costs
 
