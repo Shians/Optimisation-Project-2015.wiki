@@ -1,7 +1,7 @@
 ## Results
-`Begin running model`
+`Begin running model
+Total Cost: $315`
 
-`Total Cost: $315`
 `Day 1 in Barcelona`
 `Day 2 in Barcelona`
 `Day 3 in Barcelona`
