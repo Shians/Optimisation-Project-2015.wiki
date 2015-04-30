@@ -1,7 +1,7 @@
 # **Welcome to the Optimisation-Project-2015 wiki!**
 ## **Extensions**
 * Ria: Happiness criteria
-* * history
+ + history
 * * beaches
 * * art galleries/museums
 * * architecture
