@@ -3,7 +3,7 @@ Using these initial values:
 * min days = 3
 * max days = 6
 
-First ran it with a 25 day trip and and interrupted the computation after 5 mins once there was 125,000+ nodes in the branch and bound tree. Then tried again with only 20 days and got these results (full results below):
+First ran it with a 25 day trip and interrupted the computation after 5 mins once there was 125,000+ nodes in the branch and bound tree. Then tried again with only 20 days and got these results (full results below):
 * Computation time = 501.3s
 * BB tree nodes ~ 119,000 nodes
 
