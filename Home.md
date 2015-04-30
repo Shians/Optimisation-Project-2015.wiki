@@ -1,20 +1,20 @@
 # **Welcome to the Optimisation-Project-2015 wiki!**
 ## **Extensions**
 * Ria: Happiness criteria
- + history
-* * beaches
-* * art galleries/museums
-* * architecture
-* * night life
-* * food
-* * sport
-* * theatre
-* * skiing
++ history
++ beaches
++ art galleries/museums
++ architecture
++ night life
++ food
++ sport
++ theatre
++ skiing
 * Kenneth: Weekday/weekend airfares differentiated
 * John: one person trying to avoid/meet up with another person
 * Shian: Diminishing returns of staying in one city
 * Group: multiple people trying to spend as much time as group when they all travel to Europe
-* * varying utility cost depending on who you’re with
++ varying utility cost depending on who you’re with
 * After group extension: living with relatives reduces costs
 
 ## **Other Extensions**
